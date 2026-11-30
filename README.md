@@ -13,7 +13,7 @@
 
  1.	Open Fusion 360, create a New Design, and set the document units to mm.
 2.	Open create sketch
-<img width="913" height="769" alt="image" src="https://github.com/user-attachments/assets/45995e62-dd35-4a3f-9cec-b720d98a781f" />
+<img width="91" height="76" alt="image" src="https://github.com/user-attachments/assets/45995e62-dd35-4a3f-9cec-b720d98a781f" />
 
 
  
